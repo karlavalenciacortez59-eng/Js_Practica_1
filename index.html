@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Eje-1</title>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+    <div class="calculadora">
+        <h1>Calculadora Básica</h1>
+        <p>Ingresa dos numeros para realizar una operación aritmetica</p>
+        
+        <form>
+            <label for="numero1">Primer Número</label>
+            <input type="number" id="numero1" placeholder="Ingrese el primer número"> 
+
+
+            <label for="numero2">Segundo Número</label>
+            <input type="number" id="numero2" placeholder="Ingrese el segundo número">
+
+            <div class="botones">
+                <button onclick="sumar()">Sumar(+)</button>
+                <button onclick="restar()">Restar(-)</button>
+            </div>
+            <div class="resultado">
+                <h3>Resultado:</h3>
+                <p id="resultado">
+            
+                </p>
+
+
+            </div>
+        </form> 
+    </div>
+
+
+        <script src="assets/js/main.js"></script>
+</body>
+</html>
